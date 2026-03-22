@@ -5,7 +5,7 @@ requiring no backend or installation — just open `index.html` in a browser.
 
 ## Live Demo
 
-👉 [在线查看 / Open in Browser](https://baodewen.github.io/PeMS08-Traffic-Flow-Visualization/)
+👉 [Open in Browser](https://baodewen.github.io/PeMS08-Traffic-Flow-Visualization/)
 
 ## Dataset
 
